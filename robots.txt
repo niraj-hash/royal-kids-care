@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://royalkidscare.eduvizio.com/sitemap.xml
+Sitemap: https://rkc.eduvizio.com/sitemap.xml
